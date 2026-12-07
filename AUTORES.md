@@ -5,9 +5,9 @@ Prof. Rodrigo Gonçalves.
 
 | Integrante | Frente formal | Arquivos principais |
 |---|---|---|
-| Felipe Oliveira Alves | 1. Modelagem física e desempenho | `01_ddl.sql`, `02_carga.sql`, `04_carga_volume.sql`, `05_indices.sql`, `evidencias_explain.md`, `estudo_explain.sql` |
-| Eduardo Santos Rodarte | 2. Transações e concorrência | `06_transacoes.sql` |
-| Luiz Filipe de Sousa Santos | 3. Administração e operação | `07_seguranca.sql`, `08_backup_restauracao.md` |
+|Eduardo Rodrigues da Silva | 1. Modelagem física e desempenho | `01_ddl.sql`, `02_carga.sql`, `04_carga_volume.sql`, `05_indices.sql`, `evidencias_explain.md`,`estudo_explain.sql`|
+ 2. Transações e concorrência | `06_transacoes.sql` |
+ 3. Administração e operação | `07_seguranca.sql`, `08_backup_restauracao.md` |
 
 ## Observações
 
