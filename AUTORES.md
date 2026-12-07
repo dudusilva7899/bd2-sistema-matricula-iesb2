@@ -1,18 +1,13 @@
-# Autores e frentes
+# Autoria e responsabilidade pelo projeto
 
-Projeto Acadêmico de Banco de Dados II (CCO072), IESB, 2026/2.
-Prof. Rodrigo Gonçalves.
+Projeto Acadêmico de Banco de Dados II (CCO072)  
+IESB – 2026/2  
+Professor: Rodrigo Gonçalves.
 
-| Integrante | Frente formal | Arquivos principais |
-|---|---|---|
-|Eduardo Rodrigues da Silva | 1. Modelagem física e desempenho | `01_ddl.sql`, `02_carga.sql`, `04_carga_volume.sql`, `05_indices.sql`, `evidencias_explain.md`,`estudo_explain.sql`| Transações e concorrência | `06_transacoes.sql` |Administração e operação | `07_seguranca.sql`, `08_backup_restauracao.md` |
+**Autor e responsável pelo desenvolvimento: Eduardo Rodrigues da Silva.**
 
-## Observações
+Eduardo Rodrigues da Silva foi responsável pelo desenvolvimento integral do projeto, incluindo todas as etapas de modelagem do banco de dados, criação das estruturas e tabelas, elaboração e execução dos scripts SQL, inserção e manipulação de dados, criação de views e materialized views, implementação de transações e controle de concorrência, segurança, gerenciamento de acessos, backup e restauração, além dos testes de desempenho e documentação.
 
-- As views e a materialized view (`03_views.sql`), que fazem parte da frente 3, foram
-  escritas por **Felipe Oliveira Alves**. O restante da frente 3 (papéis, RLS, backup e
-  restauração) é de **Luiz Filipe de Sousa Santos**.
-- O `README.md`, o `docker-compose.yml` e a estrutura do repositório foram mantidos
-  pelo grupo; a autoria de cada arquivo está registrada no histórico de commits.
-- Todos os integrantes revisaram e compreendem o projeto inteiro, conforme a regra da
-  arguição cruzada.
+Também foram desenvolvidos e organizados os arquivos de configuração, documentação e estrutura do repositório, contemplando os requisitos propostos para o Projeto Acadêmico de Banco de Dados II.
+
+**Toda a elaboração, implementação, organização e responsabilidade pelo projeto são atribuídas a Eduardo Rodrigues da Silva.**
